@@ -1,0 +1,460 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Varela+Round&display=swap');
+
+
+/*Las variables globales se declaran siempre con “ :root ”, 
+son muy útiles porque si se necesitan cambiar muchos colores o fuentes o lo que sea, 
+simplemente se cambia la variable global y se cambian todas las propiedades que tienen esas variables, 
+así nos evitamos cambiar propiedades una por una. para invocar una variable, simplemente ponemos var() y dentro de los parentesis
+el nombre de la varaible */
+:root {
+    --fondo-principal: #0f172a;
+    --fondo-card: #373738;
+    --texto-primario: #f8fafc;
+    --texto-secundario: #cbd5e1;
+    --texto-info: #94a3b8;
+    --color-principal: #0284c7;
+    --color-luminoso: #38bdf8;
+    --color-borde: #334155;
+    --fuente: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* header */
+header {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 0 10px;
+    font-family: "Varela Round", sans-serif;
+    font-weight: 600;
+}
+
+header .logo:hover {
+    color: rgb(0, 0, 0);
+    background: #ffffff9b;
+    transition: 1s;
+}
+
+header .navbar {
+    position: relative;
+    display: flex;
+}
+
+header .navbar li {
+    list-style: none;
+    margin-left: 30px;
+}
+
+header .navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    transition: 0.3s;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+header .navbar li a:hover {
+    border-bottom: 5px solid rgb(5, 228, 235);
+    padding: 2px;
+}
+
+
+/*Reset y los estilos bases*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../img/circuito2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    font-family: var(--fuente);
+    background-color: var(--fondo-principal);
+    color: var(--texto-primario);
+
+    /* Controla el espacio vertical entre las líneas de texto 
+    y el 1.6 quiere decir que la altura de cada linea sera 1.6 veces el tamaño 
+    de la letra, asi podemos modificar un poco la sangria en cuanto espacio de separacion*/
+    line-height: 1.6;
+
+    /* la medida rem es una medida relativa, esta medida reacciona a la configuracion, 
+    es decir, solo mira el tamaño de la letra base del navegador, su valor por defecto lo toma de 
+    la etiqueta <html> que equivale a 16px(lo normal), es decir, 1rem = 16px */
+    padding: 2rem 1rem;
+}
+
+/* Cabecera */
+
+header .logo {
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 0 10px;
+    font-family: "Varela Round", sans-serif;
+    font-weight: 600;
+}
+
+a {
+    color: var(--color-luminoso);
+    text-decoration: none;
+
+    /* aqui se le indica que el color es la propiedad que va a ser animada, 
+    con una duracion de 0.3s y que el ritmo en el que lo va a ser es al principio lento, 
+    luego acelera a la mitad del tiempo y frena suavemente justo antes de terminar */
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--texto-primario);
+}
+
+/*Contenido principal*/
+.contenedor1 {
+    padding-top: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    /* convierte a un elemento en un contenedor de rejilla, permitiéndote alinear elementos en filas y 
+    columnas de forma precisa, es decir, cuando ponemos el grid el navegador coge a todos los hijos directos 
+    de ese contenedor y pasan a ser como piezas que se acomodan en una tabla invisible, a diferencia de block (que pone todo uno abajo de otro) 
+    o flex (que es mayormente lineal), grid piensa en dos dimensiones al mismo tiempo. */
+    display: grid;
+
+    /* con esta pripiedad le indicamos que vamos a crear columnas verticales, en este caso le decimos
+        que la fraccion del espacio disponible que es fr, sea 1 para la primera columna, y para la segunda columna junta 2, 
+        el resultado son 3 columnas pero 1 esta sola y las otras 2 estan juntas, asi dan un efecto de una columna mas ancha que la otra  */
+    grid-template-columns: 1fr 2fr;
+
+    /* el gap es simplemente el espacio vacío o pasillo que separa las columnas,
+        si no ponemos un gap, las dos columnas estarían completamente pegadas la una a la otra. */
+    gap: 2.5rem;
+}
+
+/*Componentes y secciones*/
+ion-icon {
+    color: var(--color-principal);
+}
+
+.card {
+    background-color: var(--fondo-card);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--texto-primario);
+    line-height: 1.2;
+}
+
+.sec-titulo {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-luminoso);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-borde);
+    display: inline-block;
+}
+
+/* sidebar (Izquierda)
+================================ */
+.sidebar {
+    display: flex;
+
+    /* esta propiedad solo funciona con display:flex, ya que por defecto el flex 
+    indica que los elementos hijos van uno al lado del otro en una fila horizontal,
+    pero con esta propiedad cambiamos el orden apilandolos de arriba hacia abajo en una columna */
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.profile-header {
+    text-align: center;
+}
+
+.profile-header img {
+    width: 200px;
+    height: 200px;
+    border-radius: 180px;
+    border: 4px solid var(--color-luminoso);
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1.5rem auto;
+    border: 4px solid var(--fondo-card);
+    outline: 2px solid var(--color-principal);
+    box-shadow: 0 0 20px rgba(2, 132, 199, 0.4);
+    background-color: var(--fondo-principal);
+}
+
+.name {
+    font-size: 2rem;
+    font-weight: 700px;
+    margin-bottom: 0.5rem;
+}
+
+.titulo-trabajo {
+    color: var(--color-luminoso);
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-contacto {
+    list-style: none;
+}
+
+.info-contacto li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+}
+
+.info-contacto svg {
+    width: 20px;
+    height: 20px;
+
+    /* Esta propiedad le indica al navegador con qué color debe rellenar la forma del dibujo, 
+    en este caso por lo que estamos usando iconos svg*/
+    fill: var(--color-principal);
+
+    /* Esta propiedad solo se usa cuando el elemento está dentro de una caja con display: flex, 
+    ya que si encogieramos la pagina el icono tambien lo haria (el valor seria 1), para evitar eso le ponemos el 0, 
+    asi le quitamos la capacidad de moldear ese elemento independientemente de cuanto encogamos la pagina*/
+    flex-shrink: 0;
+}
+
+.lista-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    list-style: none;
+}
+
+.etiqueta-lista {
+    background-color: var(--fondo-principal);
+    color: var(--texto-secundario);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    border: 1px solid var(--color-borde);
+    transition: all 0.3s ease;
+}
+
+.etiqueta-lista:hover {
+    border-color: var(--color-luminoso);
+    color: var(--color-luminoso);
+    background-color: rgba(56, 189, 248, 0.05);
+}
+
+/*Contenido Principal (Derecha)
+==========================================*/
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-texto {
+    color: var(--texto-secundario);
+    text-align: justify;
+    font-size: 1rem;
+}
+
+/* Timeline de Experiencia y Educación */
+.timeline {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Esta propiedad la usamos para crear elementos decorativos, en este caso la linea vertical del tiempo 
+creandola desde el css, ya que si no la usaramos tendriamos que ir al HTML a meter <div> vacios solo para poder 
+hacer la linea, para evitar eso usamos ::before, así el navegador que inventa una caja invisible y sin tamaño justo 
+antes de nuestro contenido, asi podemos darle forma y color sin tener que tocar el HTML */
+.timeline::before {
+
+    /* es muy importante para ::before, asi aparece en la pantalla, cuando ponemos las comillas vacias, 
+    creamos un elemento en blanco y sin texto, sin esta línea, el elemento no existe. */
+    content: '';
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--color-borde);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+
+/* Es un selector que afecta solo al último elemento dentro de un grupo o contenedor,
+es decir, si hay varios elementos iguales, aplica las reglas solo al último y 
+deja a todos los anteriores intactos. */
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.85rem;
+    /* Circulo alineado con la linea */
+    top: 0.3rem;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--fondo-card);
+    border: 2px solid var(--color-principal);
+    transition: background-color 0.3s ease;
+}
+
+/* Si usamos juntos el hover y el before reacciona en cadena,
+   el :hover detecta el cursor cuando pasa por encima y el ::before hace que los cambios de color y brillo 
+   se apliquen únicamente a la caja invisible, que en este caso es el circulo, asi el circulo se ilumina 
+   al pasar por cualquier bloque*/
+.timeline-item:hover::before {
+    background-color: var(--color-luminoso);
+    box-shadow: 0 0 10px var(--color-luminoso);
+}
+
+.item-header {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.5rem;
+}
+
+
+.item-header {
+    /* Esta propiedad coloca los elementos uno al lado del otro en una fila horizontal, 
+       es como poner los elementos hijos en fila en lugar en vez de que se apilen hacia abajo */
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    /* El baseline hace que la base de las letras de todos los elementos 
+       se apoyen sobre una misma línea que es invisible, asi cuando el texto es gigante y otro mas pequeño, 
+       no parecen estar ocupando ocupando otro espacio, sino que comparten el mismo renglon */
+    align-items: baseline;
+}
+
+
+.item-titulo {
+    font-size: 1.15rem;
+    color: var(--texto-primario);
+    font-weight: 600;
+}
+
+.item-empresa {
+    color: var(--color-luminoso);
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 0.2rem;
+}
+
+.item-date {
+    color: var(--texto-info);
+    font-size: 0.85rem;
+    font-weight: 500;
+    background-color: var(--fondo-principal);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid var(--color-borde);
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.item-description {
+    color: var(--texto-secundario);
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.item-description ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.item-description li {
+    margin-bottom: 0.3rem;
+}
+
+
+/*Idiomas*/
+.cont-idioma {
+    margin-bottom: 1rem;
+}
+
+.idioma-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+}
+
+.tipo-idioma {
+    color: var(--texto-primario);
+    font-weight: 500;
+}
+
+.nivel-idioma {
+    color: var(--texto-info);
+}
+
+.barra-seguimiento {
+    height: 6px;
+    background-color: var(--fondo-principal);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.relleno-seguimiento {
+    height: 100%;
+    background-color: var(--color-principal);
+}
+
+.relleno-seguimiento.uno {
+    width: 100%;
+}
+
+.relleno-seguimiento.dos {
+    width: 85%;
+}
+
+.relleno-seguimiento.tres {
+    width: 50%;
+}

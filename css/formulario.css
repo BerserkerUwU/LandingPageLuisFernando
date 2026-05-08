@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Varela+Round&display=swap');
+
+:root {
+    --fondo-principal: #0f172a;
+    --fondo-card: #373738;
+    --texto-primario: #f8fafc;
+    --texto-secundario: #cbd5e1;
+    --texto-info: #94a3b8;
+    --color-principal: #0284c7;
+    --color-luminoso: #38bdf8;
+    --color-borde: #334155;
+    --fuente: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* header */
+header {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 0 10px;
+    font-family: "Varela Round", sans-serif;
+    font-weight: 600;
+}
+
+header .logo:hover {
+    color: rgb(0, 0, 0);
+    background: #ffffff9b;
+    transition: 1s;
+}
+
+header .navbar {
+    position: relative;
+    display: flex;
+}
+
+header .navbar li {
+    list-style: none;
+    margin-left: 30px;
+}
+
+header .navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    transition: 0.3s;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+header .navbar li a:hover {
+    border-bottom: 5px solid rgb(5, 228, 235);
+    padding: 2px;
+}
+
+
+body {
+    background-image: url(../img/circuito2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    font-family: var(--fuente);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contact-container {
+    background-color: var(--fondo-card);
+    padding: 2.5rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid var(--color-borde);
+    margin-top: 5rem;
+}
+
+.contacto-cabecera {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.contacto-cabecera h2 {
+    font-size: 1.8rem;
+    color: var(--color-luminoso);
+    margin-bottom: 0.5rem;
+}
+
+.contacto-cabecera p {
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+}
+
+.formulario-grupo {
+    margin-bottom: 1.5rem;
+}
+
+.formulario-grupo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--texto-primario);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.formulario-grupo input, 
+.formulario-grupo textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: var(--fondo-principal);
+    border: 1px solid var(--color-luminoso);
+    border-radius: 8px;
+    color: var(--texto-primario);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+/* El :focus cuando el usuario hace clic dentro del campo y se activa, 
+cambia el color del borde y añade un resplandor para resaltar que parte 
+del formulario esta activa */
+.formulario-grupo input:focus, 
+.formulario-grupo textarea:focus {
+    border-color: var(--color-principal);
+    box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2);
+}
+
+.formulario-grupo input::placeholder, 
+.formulario-grupo textarea::placeholder {
+    color: var(--texto-info);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.enviar-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: var(--color-luminoso);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.enviar-btn:hover {
+    background-color: var(--color-principal);
+    transform: translateY(-1px);
+}
+
+.enviado {
+    display: none;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid #10b981;
+    color: #34d399;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,1 @@
+La mayoria de propiedades nuevas están explicadas en el css del CV, y alguna suelta en el css de formulario

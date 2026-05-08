@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- QUITAR TODOS LOS style del HTML y explicar el codigo que no hemos usado nunca -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/cv.css">
+    <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Currículum Vitae</title>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="logo">Luis Fernando Quinayas Guarin</a>
+        <ul class="navbar">
+            <li><a href="../index.html">Quién soy</a></li>
+            <li><a href="./cv.html">CV</a></li>
+            <li><a href="./proyectos.html">Proyectos destacados</a></li>
+            <li><a href="./formulario.html">Contacto</a></li>
+        </ul>
+    </header>
+    <div class="contenedor1">
+        <!-- SIDEBAR (Columna Izquierda) -->
+        <aside class="sidebar">
+            <div class="card profile-header">
+                <img src="../img/perfil.jpg" alt="foto-perfil">
+
+                <h1 class="name">Luis Fernando Quinayas Guarin</h1>
+                <p class="titulo-trabajo">Especialista en administracion de sistemas</p>
+
+                <ul class="info-contacto">
+                    <li>
+                        <ion-icon name="mail-outline"></ion-icon>
+                        <span>luisfernandoq01@gmail.com</span>
+                    </li>
+                    <li>
+                        <ion-icon name="call-outline"></ion-icon>
+                        <span>+34 635 26 64 03</span>
+                    </li>
+                    <li>
+                        <ion-icon name="map-outline"></ion-icon>
+                        <span>Borox, Toledo</span>
+                    </li>
+                    <li>
+                        <ion-icon name="logo-linkedin"></ion-icon>
+                        <a href="www.linkedin.com/in/luis-fernando-quinayas-guarin-8b49a9219"
+                            target="_blank">linkedin.com/Luis_Fernando</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2 class="sec-titulo">Habilidades Técnicas</h2>
+                <ul class="lista-habilidades">
+                    <li class="etiqueta-lista">Administración Linux</li>
+                    <li class="etiqueta-lista">Cloud Infrastructure (AWS)</li>
+                    <li class="etiqueta-lista">Virtualización & Docker</li>
+                    <li class="etiqueta-lista">Seguridad de Redes</li>
+                    <li class="etiqueta-lista">Bash & Automatización</li>
+                    <li class="etiqueta-lista">Nagios (Monitoring)</li>
+                    <li class="etiqueta-lista">Pentesting Básico</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2 class="sec-titulo">Idiomas</h2>
+
+                <div class="cont-idioma">
+                    <div class="idioma-info">
+                        <span class="tipo-idioma">Español</span>
+                        <span class="nivel-idioma">Nativo</span>
+                    </div>
+                    <div class="barra-seguimiento">
+                        <div class="relleno-seguimiento uno"></div>
+                    </div>
+                </div>
+
+                <div class="cont-idioma">
+                    <div class="idioma-info">
+                        <span class="tipo-idioma">Inglés</span>
+                        <span class="nivel-idioma">C1 Avanzado</span>
+                    </div>
+                    <div class="barra-seguimiento">
+                        <div class="relleno-seguimiento dos"></div>
+                    </div>
+                </div>
+
+                <div class="cont-idioma">
+                    <div class="idioma-info">
+                        <span class="tipo-idioma">Alemán</span>
+                        <span class="nivel-idioma">A2 Intermedio</span>
+                    </div>
+                    <div class="barra-seguimiento">
+                        <div class="relleno-seguimiento tres"></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- cont-principal (columna derecha) -->
+        <main class="main-content">
+
+            <section class="card">
+                <h2 class="sec-titulo">Perfil Profesional</h2>
+                <p class="info-texto">
+                    Especialista técnico con formación sólida en <strong>Sistemas Microinformáticos y Redes
+                        (SMR)</strong>
+                    y actualmente cursando el grado superior en <strong>Administración de Sistemas (ASIR)</strong>.
+                    Apasionado por la ciberseguridad y la infraestructura IT.
+                    Mi enfoque combina la resolución de incidencias a nivel de hardware con la administración avanzada
+                    de servicios en red y la automatización mediante contenedores
+                </p>
+            </section>
+
+            <section class="card">
+                <h2 class="sec-titulo">Experiencia Laboral</h2>
+
+                <div class="timeline">
+                    <!-- Trabajo 1 -->
+                    <div class="timeline-item">
+                        <div class="item-header">
+                            <div>
+                                <h3 class="item-titulo">Novares Ibérica Seseña</h3>
+                                <div class="item-empresa">TÉCNICO DE SOPORTE & SISTEMAS</div>
+                            </div>
+                            <div class="item-date">2025</div>
+                        </div>
+                        <div class="item-description">
+                            <ul>
+                                <li>
+                                    Soporte técnico a empleados y resolucioón de incidencias diarias.
+                                </li>
+                                <li>
+                                    Mantenimiento e instalación de equipos y periféricos.
+                                </li>
+                                <li>
+                                    Actualización de sistemas y configuración básica de dispositivos.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Trabajo 2 -->
+                    <div class="timeline-item">
+                        <div class="item-header">
+                            <div>
+                                <h3 class="item-titulo">Trinamo AG (Suiza)</h3>
+                                <div class="item-empresa">PRACTICUM WEB & DIGITAL</div>
+                            </div>
+                            <div class="item-date">2021</div>
+                        </div>
+                        <div class="item-description">
+                            <ul>
+                                <li>
+                                    Adaptacion de plantillas y configuración básica de plugins.
+                                </li>
+                                <li>
+                                    Primer contacto con entronos digitales y trabajo colaborativo en proyectos web.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="sec-titulo">Educación y Certificaciones</h2>
+
+                <div class="timeline">
+                    <!-- Educación 1 -->
+                    <div class="timeline-item">
+                        <div class="item-header">
+                            <div>
+                                <h3 class="item-titulo">FPGS Administración de Sistemas en Redes</h3>
+                                <div class="item-empresa">Universidad Europea de Madrid</div>
+                            </div>
+                            <div class="item-date">2025-2027</div>
+                        </div>
+                    </div>
+
+                    <!-- Educación 2 -->
+                    <div class="timeline-item">
+                        <div class="item-header">
+                            <div>
+                                <h3 class="item-titulo">FPGM Sistemas Microinformaticos y Redes</h3>
+                                <div class="item-empresa">IES LAS SALINAS - Seseña</div>
+                            </div>
+                            <div class="item-date">2023 - 2025</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificaciones integradas al final -->
+                <h3 class="item-titulo"
+                    style="margin-top: 2rem; margin-bottom: 1rem; color: var(--text-secondary); font-size: 1rem;">
+                    <a href="https://www.credly.com/users/luis-fernando-quinayas">Certificaciones Destacadas</a>
+                </h3>
+                <ul class="lista-habilidades">
+                    <li class="etiqueta-lista" style="border-color: var(--accent-primary);">
+                        LPI (Linux Essentials)
+                    </li>
+                    <li class="etiqueta-lista" style="border-color: var(--accent-primary);">
+                        LPIC-1 (Linux Administrator)
+                    </li>
+                    <li class="etiqueta-lista" style="border-color: var(--accent-primary);">
+                        AWS Cloud Foundations
+                    </li>
+                </ul>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>
